@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging / temporary deliver pack
+deliver_pack/
+deliver_pack.zip
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Runtime Generated Data (ignore large raw/cleaned data, keep sample and folder structures)
+data/raw_*.csv
+data/cleaned_jobs.csv
+data/jobs_latest.json
+data/cleaning_report.json
+data/archive/*
+!data/archive/.gitkeep
+!data/sample_cleaned_jobs.csv
+!data/sample_jobs_latest.json
+
+# Web demo cache or local outputs if any
+data/web_demo/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
